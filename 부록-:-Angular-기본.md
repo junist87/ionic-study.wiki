@@ -17,3 +17,10 @@
 </container-element>
 ~~~
 
+
+# ngFor
+> *ngFor : for 구문, forEach 구문처럼 쓰인다.
+~~~
+<element *ngFor="let-item of items; let-i=index">
+<
+~~~
