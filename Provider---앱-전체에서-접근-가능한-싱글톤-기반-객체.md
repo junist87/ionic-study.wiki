@@ -1,5 +1,9 @@
 # Provider
-> 앱 전체에서 접근 가능한 싱글톤 기반 객체  
+> 정의 : 앱 전체에서 접근 가능한 싱글톤 기반 객체  
+> 모든 모듈의 constructor 에서 선언하여 불러올수 있다.
+~~~
+constructor (private provider: Provider ) { }
+~~~
 ## 1. 생성
 
 > Ionic project 위치에서 다음 커맨드 실행
